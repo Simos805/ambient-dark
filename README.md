@@ -27,7 +27,7 @@ With the default settings, Sensor mode switches to Dark below 100 lux or back to
 
 ## Display compatibility
 
-Supports the built-in ambient light sensor on Apple Silicon MacBooks. External sensors must expose readable illuminance over standard USB HID. The external sensor path in Ambient Dark has not been verified on Apple Studio Display or Studio Display XDR. If more than one sensor is available, you can pair one with the main display in settings. If no compatible sensor is available, your appearance stays unchanged.
+Supports the built-in ambient light sensor on Apple Silicon MacBooks. External sensors must expose readable illuminance over standard USB HID. Ambient Dark’s automatic Light/Dark switching has been tested on Apple Studio Display XDR. The standard Apple Studio Display has not been verified. If more than one sensor is available, you can pair one with the main display in settings. If no compatible sensor is available, your appearance stays unchanged.
 
 While your Mac is locked, macOS may not show the change until you unlock. It won’t change appearance on the FileVault sign-in screen. Settings stay on your Mac; there’s no account or analytics.
 
