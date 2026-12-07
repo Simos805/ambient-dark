@@ -11,6 +11,10 @@ Automatically switch macOS between Light and Dark Mode based on the light in you
 
 [Download Ambient Dark](../../releases/latest)
 
+## Screenshot
+
+<img src="ambient-dark-screenshot.png" alt="Ambient Dark settings in English" width="420">
+
 ## Features
 
 - **Sensor mode:** Uses the ambient light sensor of your main display. Set your own light threshold and switching delay. Separate thresholds for entering and leaving Dark Mode prevent repeated switching near the cutoff.
